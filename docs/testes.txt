@@ -1,0 +1,16 @@
+Cadastro HTTP 201 — OK
+Consulta individual — OK
+Venda dinheiro e troco — OK
+Baixa e alerta — OK
+Rejeicao sem estoque — OK
+Rejeicao pagamento insuficiente — OK
+Saldo inalterado apos rejeicoes — OK
+Venda Pix — OK
+Reposicao — OK
+Reposicao invalida — OK
+Fechamento e ranking — OK
+Data sem vendas — OK
+Preco invalido — OK
+CSV gravados — OK
+Persistencia apos reinicio — OK
+CLI via HTTP — OK

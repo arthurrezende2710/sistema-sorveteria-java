@@ -1,0 +1,6 @@
+.idea/
+out/
+*.iml
+*.class
+data/*.csv
+__pycache__/
